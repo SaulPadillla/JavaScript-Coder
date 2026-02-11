@@ -1,27 +1,33 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculadora de Propinas</title>
+    <link rel="stylesheet" href="./css/styles.css">
 </head>
-
 <body>
-    <h1>CALCULADORA-PROPINAS</h1>
+
+    <h1>CALCULADORA - PROPINAS</h1>
+
     <p>
-        Este simulador te permite calcular de forma rápida y sencilla cuánto debes dejar de propina en un restaurante.
-        Solo ingresa el monto de tu cuenta y el porcentaje de propina que deseas dejar, y el sistema calculará
-        automáticamente el monto de la propina y el total a pagar.
-    </p>
-    <P>
-        Se generozo, Por favor. Muchas gracias:)
-    </P>
-    <p>
-        Vuelva Pronto ⭐⭐⭐
+        Ingresa el monto de tu cuenta y el porcentaje de propina.
+        El sistema calculará automáticamente el total a pagar.
     </p>
 
-    <script src="./simulador.js"></script>
+    <!-- FORMULARIO -->
+    <form id="formPropina">
+        <input type="number" id="monto" placeholder="Monto de la cuenta" required>
+        <input type="number" id="porcentaje" placeholder="Propina (%)" required>
+        <button type="submit">Calcular</button>
+    </form>
+
+    <div id="resultado"></div>
+
+    <h2>Historial</h2>
+    <div id="historial"></div>
+
+    <script src="./js/simulador.js"></script>
 </body>
 
 </html>
