@@ -1,0 +1,26 @@
+[
+  {
+    "id": "restaurante",
+    "nombre": "Restaurante",
+    "descripcion": "Comida y cena",
+    "propinaSugerida": 15
+  },
+  {
+    "id": "bar",
+    "nombre": "Bar / Cafeteria",
+    "descripcion": "Bebidas y snacks",
+    "propinaSugerida": 10
+  },
+  {
+    "id": "hotel",
+    "nombre": "Hotel",
+    "descripcion": "Servicio de habitacion",
+    "propinaSugerida": 20
+  },
+  {
+    "id": "delivery",
+    "nombre": "Delivery",
+    "descripcion": "Pedido a domicilio",
+    "propinaSugerida": 12
+  }
+]

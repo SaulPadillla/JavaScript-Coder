@@ -5,28 +5,71 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculadora de Propinas</title>
     <link rel="stylesheet" href="./css/styles.css">
+    <!--- SweetAlert2 CDN --->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
+
 <body>
 
-    <h1>CALCULADORA - PROPINAS</h1>
+    <header>
+        <h1>Simulador de Propinas</h1>
+        <p>
+            Calculá tu propina según el tipo de servicio y dividila entre comensales e amigos
+        </p>
+    </header>
 
+  <main class="contenedor">
+
+    <!-- Paso 1: Tipo de servicio aplicado -->
+    <section class="tarjeta" id="seccion-servicio">
+      <h2> Tipo de servicio</h2>
+      <!-- Aca los botones se generan dinamicamente del JS con la informacion del JSON -->
+      <div class="grid-servicios" id="gridServicios"></div>
+    </section>
+
+    <!-- Paso 2: Formulario del Calculo -->
+    <section class="tarjeta">
+      <h2>Detalle de la cuenta</h2>
+
+      <div class="campo">
+        <label for="monto">Monto total de la cuenta ($)</label>
+        <input type="number" id="monto" placeholder="Ej: 5000" min="1">
+      </div>
+
+      <div class="fila-campos">
+        <div class="campo">
+          <label for="porcentaje">Propina (%)</label>
+          <input type="number" id="porcentaje" placeholder="Ej: 15" min="0" max="100">
+        </div>
+        <div class="campo">
+          <label for="comensales">Comensales</label>
+          <input type="number" id="comensales" placeholder="Ej: 4" min="1" value="1">
+        </div>
+      </div>
+
+      <button class="btn-calcular" id="btnCalcular">Calcular propina</button>
+    </section>
+
+    <!--- Resultado generado --->
+    <section id="resultado"></section>
+
+    <!--- Historial --->
+    <section class="tarjeta">
+      <div class="hist-header">
+        <h2> Historial</h2>
+        <button class="btn-limpiar" id="btnLimpiar">Limpiar todo</button>
+      </div>
+      <div id="historial"></div>
+    </section>
+
+  </main>
+
+  <footer>
     <p>
-        Ingresa el monto de tu cuenta y el porcentaje de propina.
-        El sistema calculará automáticamente el total a pagar.
+        © Todos los derechos reservados — SP · Saul Padilla
     </p>
-
-    <!-- FORMULARIO -->
-    <form id="formPropina">
-        <input type="number" id="monto" placeholder="Monto de la cuenta" required>
-        <input type="number" id="porcentaje" placeholder="Propina (%)" required>
-        <button type="submit">Calcular</button>
-    </form>
-
-    <div id="resultado"></div>
-
-    <h2>Historial</h2>
-    <div id="historial"></div>
-
+  </footer>
+  
     <script src="./js/simulador.js"></script>
 </body>
 
